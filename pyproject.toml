@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pytest-positive"
+version = "0.1.0"
+description = "Makes all your tests pass. No exceptions."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = ["pytest>=7"]
+classifiers = [
+    "Framework :: Pytest",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.entry-points."pytest11"]
+positive = "pytest_positive"
+
+[tool.setuptools]
+py-modules = ["pytest_positive"]
